@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+.env*
+*.key
+*.log
+*.jsonl
+*.plist
+models.json
+*-models.json
+config.toml*
+recovery/
+runtimes/
+releases/
+*.pkg

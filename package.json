@@ -1,0 +1,10 @@
+{
+  "name": "codex-copilot-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local macOS Responses proxy backed by the GitHub Copilot SDK",
+  "engines": { "node": "^20.19.0 || >=22.12.0" },
+  "scripts": { "test": "node --test", "verify": "node scripts/verify.mjs" },
+  "dependencies": { "@microsoft/copilot-sdk": "2.0.7" }
+}
